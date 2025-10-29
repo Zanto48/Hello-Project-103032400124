@@ -1,0 +1,35 @@
+package main
+
+import "fmt"
+
+func main() {
+	var tinggi, berat float64
+	var umur int
+	var jenisKelamin string
+	var menu string
+
+	fmt.Println("=== Masukan Data Pribadi ===")
+	fmt.Print("Tinggi Badan (cm): ")
+	fmt.Scanln(&tinggi)
+
+	fmt.Print("Berat Badan (kg): ")
+	fmt.Scanln(&berat)
+
+	fmt.Print("Umur (tahun): ")
+	fmt.Scanln(&umur)
+
+	fmt.Print("Jenis Kelamin (L/P): ")
+	fmt.Scanln(&jenisKelamin)
+
+	for {
+		fmt.Println("\n=== menu ===")
+		fmt.Println("1. ")
+		fmt.Println("2. ")
+		fmt.Println("3. ")
+		fmt.Println("4. ")
+		fmt.Println("5. ")
+		fmt.Print("Pilih Menu (1/2/3/4): ")
+		fmt.Scanln(&menu)
+	}
+
+}
